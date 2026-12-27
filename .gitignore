@@ -1,0 +1,38 @@
+# Binários e diretórios de build
+build/
+fastgrep
+test_fastgrep
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.out
+
+# Artefatos de debug/perfil
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+core
+vgcore.*
+
+# Caches e arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.db
+*.db-wal
+*.db-shm
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
