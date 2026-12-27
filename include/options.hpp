@@ -29,19 +29,10 @@ struct ParseResult {
     std::string error;
 };
 
-// Normaliza uma extensao para lowercase sem ponto inicial (ex.: ".CPP" -> "cpp").
 std::string normalize_extension(std::string_view ext);
-
-// Adiciona extensoes de uma lista separada por virgulas (ex.: "cpp,.hpp,h").
 void add_extensions(std::string_view raw, std::unordered_set<std::string>& out);
-
-// Retorna o numero efetivo de threads a usar.
 std::size_t effective_threads(const Options& options) noexcept;
-
-// Faz o parse dos argumentos da linha de comando.
 ParseResult parse_args(int argc, char* argv[]);
-
-// Texto de ajuda exibido com -h / --help.
 std::string format_help(std::string_view program_name);
 
 } // namespace fastgrep
